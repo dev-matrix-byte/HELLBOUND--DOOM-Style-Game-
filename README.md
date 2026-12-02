@@ -1,3 +1,4 @@
+![Gameplay demo](hellbound.gif)
 HELLBOUND
 An old-school first-person shooter that runs in your browser.
 
