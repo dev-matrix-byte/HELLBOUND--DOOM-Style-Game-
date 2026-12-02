@@ -50,7 +50,29 @@ Switch weapon	1–4 or mouse wheel
 Automap	Tab
 Music on/off	M
 Pause	P or Esc
-Click the game window to capture the mouse for full mouse-look.
+Click the game window to capture the mouse for # HELLBOUND
 
+## Prerequisites
+
+- [Node.js](https://nodejs.org/) (v18 or higher recommended)
+- `npm` (included with Node.js)
+
+## Installation & Running
+
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/dev-matrix-byte/HELLBOUND--DOOM-Style-Game-.git](https://github.com/dev-matrix-byte/HELLBOUND--DOOM-Style-Game-.git)
+   cd HELLBOUND--DOOM-Style-Game-full mouse-look.
+2. **Install Dependencies:**
+   ```bash
+   npm install
+3. **Start a Development Server:**
+   ```bash
+   npm run dev
+4. **Play:**
+   Open the local URL shown in your terminal (usually http://localhost:5173 or http://localhost:3000) in your browser.
+   
 Short version
 "One marine. Three levels. A pistol and fifty bullets. Rip and tear through a retro raycast shooter built entirely in the browser, with no downloads, no assets and no mercy."
+
+
